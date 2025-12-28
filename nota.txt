@@ -1,2 +1,5 @@
 # How to Resolve Git Merge Conflict
 <h2>El autor es Adam</h2>
+
+# How to Resolve Git Merge Conflict"
+<h2>El autor es Eutiquio</h2>
